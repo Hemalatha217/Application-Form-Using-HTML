@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TCS Job Application Form</title>
+</head>
+<body>
+    <center>
+        <h1>TCS Company</h1>
+        <h2>Job Application Form</h2>
+        <p>Apply for your dream job at TCS!</p>
+    </center>
+    <form>
+        <h3>Personal Information</h3>
+        <label>Full Name:</label>
+        <input type="text" name="fullname"
+               placeholder="Enter your full name" required>
+        <br><br>
+        <label>Date of Birth:</label>
+        <input type="date" name="dob" required>
+        <br><br>
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male" required> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
+        <label>Email Address:</label>
+        <input type="email" name="email"
+               placeholder="Enter your email" required>
+        <br><br>
+        <label>Mobile Number:</label>
+        <input type="tel" name="mobile"
+               placeholder="Enter 10 digit number"
+               pattern="[0-9]{10}" required>
+        <br><br>
+        <h3>Educational Details</h3>
+        <label>Qualification:</label>
+        <select name="qualification" required>
+            <option value="">Select Qualification</option>
+            <option value="UG">Undergraduate</option>
+            <option value="PG">Postgraduate</option>
+            <option value="Diploma">Diploma</option>
+        </select>
+        <br><br>
+        <label>Department:</label>
+        <select name="department" required>
+            <option value="">Select Department</option>
+            <option value="Computer Science">Computer Science</option>
+            <option value="Information Technology">Information Technology</option>
+            <option value="Commerce">Commerce</option>
+            <option value="Mathematics">Mathematics</option>
+        </select>
+        <br><br>
+        <label>Percentage:</label>
+        <input type="number" name="percentage"
+               placeholder="Enter your percentage"
+               min="0" max="100" required>
+        <br><br>
+        <h3>Job Details</h3>
+        <label>Position Applying For:</label>
+        <select name="position" required>
+            <option value="">Select Position</option>
+            <option value="Software Developer">Software Developer</option>
+            <option value="Data Analyst">Data Analyst</option>
+            <option value="Web Developer">Web Developer</option>
+            <option value="System Engineer">System Engineer</option>
+            <option value="AI Engineer">AI Engineer</option>
+        </select>
+        <br><br>
+        <label>Experience:</label>
+        <select name="experience" required>
+            <option value="">Select Experience</option>
+            <option value="Fresher">Fresher</option>
+            <option value="1-2 Years">1-2 Years</option>
+            <option value="3-5 Years">3-5 Years</option>
+        </select>
+        <br><br>
+        <label>Upload Resume:</label>
+        <input type="file" name="resume"
+               accept=".pdf" required>
+        <br><br>
+        <label>Address:</label>
+        <textarea name="address" rows="3" cols="30"
+                  placeholder="Enter your address"></textarea>
+        <br><br>
+        <input type="checkbox" name="declaration" required>
+        I declare that the information provided is correct.
+        <br><br>
+        <input type="submit" value="Submit Application">
+        <input type="reset" value="Reset">
+    </form>
+</body>
+</html>
