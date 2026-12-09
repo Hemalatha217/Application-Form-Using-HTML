@@ -66,14 +66,6 @@ Application-Form-Using-HTML/
 └── README.md
 ```
 
-## Screenshots
-
-Add your project output screenshot here.
-
-Example:
-
-![TCS Job Application Form](screenshot.png)
-
 ## Learning Outcomes
 
 Through this project, I learned:
